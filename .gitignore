@@ -1,0 +1,6 @@
+# Each project below has its own git repo; they are NOT tracked here.
+taskflow-api/
+pathviz/
+documind/
+finsight/
+linklytics/
